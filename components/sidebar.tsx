@@ -3,7 +3,7 @@
 import { Home, LayoutDashboard, Megaphone, List, Settings } from "lucide-react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { Card, CardHeader, CardContent } from "@aes/ui";
+import { Card, CardContent, CardHeader } from "@aes/ui";
 
 export function Sidebar() {
   const pathname = usePathname();
