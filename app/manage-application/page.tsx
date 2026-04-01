@@ -6,13 +6,13 @@ import { api } from "@/convex/_generated/api";
 import { useAuth } from "@clerk/nextjs";
 import { useState } from "react";
 
-export default function Manage ApplicationPage() {
+export default function ManageApplicationPage() {
   const { orgId, userId } = useAuth();
   const items = useQuery(
-    api.manage-application.queries.list,
+    api["manage-application"].queries.list,
     orgId ? { orgId } : "skip"
   );
-  const remove = useMutation(api.manage-application.mutations.remove);
+  const remove = useMutation(api["manage-application"].mutations.remove);
 
   const [removing, setRemoving] = useState<string | null>(null);
 
