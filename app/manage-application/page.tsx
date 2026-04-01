@@ -56,7 +56,7 @@ export default function ManageApplicationPage() {
             </tr>
           </thead>
           <tbody>
-            {items.map((item) => (
+            {items.map((item: any) => (
               <tr key={item._id} className="border-t hover:bg-muted/50">
                 <td className="px-4 py-3 font-mono text-sm">{item._id}</td>
                 <td className="px-4 py-3 text-sm text-muted-foreground">
